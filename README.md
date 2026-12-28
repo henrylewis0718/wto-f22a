@@ -2,11 +2,11 @@
 
 ![F-22A](cover.jpg)
 
-**WTOffline · v1.3.6** · USA IX · BR 15.7 · Windows · Launcher `0.1.14` · Game `2.63.0.31`
+**WTOffline · v1.3.8** · USA IX · BR 15.7 · Windows · Launcher `0.1.14` · Game `2.63.0.31`
 
 **模组制作 | Mod creator**　[HenryLewis](https://github.com/henrylewis0718)
 
-**[下载玩家包 | Download ZIP · 61.35 MB](https://github.com/henrylewis0718/wto-f22a/releases/download/v1.3.6/wto-f22a-1.3.6.zip)**　·　[SHA-256](https://github.com/henrylewis0718/wto-f22a/releases/download/v1.3.6/wto-f22a-1.3.6.zip.sha256)　·　[发布页 | Release](https://github.com/henrylewis0718/wto-f22a/releases/tag/v1.3.6)
+**[下载玩家包 | Download ZIP · 61.35 MB](https://github.com/henrylewis0718/wto-f22a/releases/download/v1.3.8/wto-f22a-1.3.8.zip)**　·　[SHA-256](https://github.com/henrylewis0718/wto-f22a/releases/download/v1.3.8/wto-f22a-1.3.8.zip.sha256)　·　[发布页 | Release](https://github.com/henrylewis0718/wto-f22a/releases/tag/v1.3.8)
 
 接在美国空军科技树的 F-15C 金鹰后面，空历 15.7，陆历 14.7，陆全真 14.3。
 
@@ -46,7 +46,7 @@ Find it after the F-15C Golden Eagle in the US air tree. Air RB 15.7, Ground RB 
 
 ## 下载与安装
 
-1. 在上方下载 `wto-f22a-1.3.6.zip`。GitHub 自动生成的 `Source code` 压缩包只有说明和封面。
+1. 在上方下载 `wto-f22a-1.3.8.zip`。GitHub 自动生成的 `Source code` 压缩包只有说明和封面。
 2. 退出游戏，打开 WTOffline Launcher 的模组文件夹，把压缩包里的 `wto-f22a` 文件夹整个放进去。检查 `mods/wto-f22a/mod.jsonc` 是否存在。
 3. 刷新列表，启用「F-22A · 美国空军科技树」，从启动器启动游戏。
 
@@ -54,7 +54,7 @@ Find it after the F-15C Golden Eagle in the US air tree. Air RB 15.7, Ground RB 
 
 ## Download and install
 
-1. Download `wto-f22a-1.3.6.zip` above. GitHub's automatic `Source code` archives contain only this README and the cover.
+1. Download `wto-f22a-1.3.8.zip` above. GitHub's automatic `Source code` archives contain only this README and the cover.
 2. Close the game, open the WTOffline Launcher mods folder and put the whole `wto-f22a` folder from the ZIP there. The manifest should be at `mods/wto-f22a/mod.jsonc`.
 3. Refresh the list, enable **F-22A · US Air Tree** and launch the game from the launcher.
 
@@ -62,7 +62,7 @@ See `README.en.md` in the ZIP for handling notes, the research order and more.
 
 ## SHA-256
 
-`5eea25fa5ef3aff19c4c539bea3d46a8074f27e44ca9ad188c3fd54a34983063`
+`8696e879eb60ea4498dfbefc1bbcbda4385a09c9bc381431bf1d814b6130dbbc`
 
 ## 说明 | Notes
 
